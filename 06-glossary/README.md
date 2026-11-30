@@ -4,6 +4,14 @@
 
 更底层的工程思想和基础概念放在 [[07-foundations/README]]。Glossary 只做简短术语索引，不承载完整概念解释。
 
+## 宏观认知索引
+
+| 类别 | 内容 | 备注 |
+| --- | --- | --- |
+| 系统类型 | [[06-glossary/system-types]] | 区分后台、ERP、CMS、低代码、SaaS、平台等系统类型 |
+| 设计约束 | [[06-glossary/design-constraints]] | 分析权限、多租户、状态、扩展性、部署复杂度等约束 |
+| 架构范式 | [[06-glossary/architecture-patterns]] | 抽象代码驱动、元数据驱动、状态机、插件化等设计范式 |
+
 ## 术语索引
 
 | 术语 | 含义 | 来源项目 | 备注 |

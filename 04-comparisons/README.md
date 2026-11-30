@@ -14,6 +14,8 @@
 | 主题 | 项目 | 状态 | 文档 |
 | --- | --- | --- | --- |
 | RuoYi/Yudao 与 ERPNext 对比 | `zhijiantianya/ruoyi-vue-pro`、`frappe/erpnext` | 草稿 | [[ruoyi-vue-pro-vs-erpnext]] |
+| RuoYi/Yudao 与 Directus 对比 | `zhijiantianya/ruoyi-vue-pro`、`directus/directus` | 新增 | [[ruoyi-vs-directus]] |
+| RuoYi/Yudao 与 JeecgBoot 对比 | `zhijiantianya/ruoyi-vue-pro`、`jeecgboot/JeecgBoot` | 新增 | [[ruoyi-vs-jeecgboot]] |
 | Yudao 单体版与 Cloud 版对比 | `zhijiantianya/ruoyi-vue-pro`、`zhijiantianya/yudao-cloud` | 草稿 | [[yudao-monolith-vs-cloud]] |
 | Yudao Vue3 与 Vben 前端对比 | `yudaocode/yudao-ui-admin-vue3`、`yudaocode/yudao-ui-admin-vben` | 草稿 | [[yudao-ui-admin-vue3-vs-vben]] |
 | 后台脚手架对比 | `zhijiantianya/ruoyi-vue-pro`、`jeecgboot/JeecgBoot`、`flipped-aurora/gin-vue-admin` | 草稿 | [[admin-scaffold-comparison]] |
